@@ -1,5 +1,13 @@
 [
   {
+    "guid": "https://web.eagora.app/a/esplugadefrancoli/details/01M9TTT9DFVZHGVBFRVCX1RJQZ/actes-de-nadal-del-divendres-25-de-desembre",
+    "title": "Actes de Nadal del divendres 25 de desembre",
+    "link": "https://web.eagora.app/a/esplugadefrancoli/details/01M9TTT9DFVZHGVBFRVCX1RJQZ/actes-de-nadal-del-divendres-25-de-desembre",
+    "published": "2026-12-25T10:00:06+00:00",
+    "summary": "<div><strong>Dia de Nadal. Celebraci&oacute; del Naixement de Jes&uacute;s</strong><br /><i>A les 12.30 h a l'esgl&eacute;sia vella de Sant Miquel Arc&agrave;ngel<br /></i>Organitza: Parr&ograve;quia de Sant Miquel Arc&agrave;ngel\n        \n    </div>",
+    "fetched_at": "2026-12-25T15:04:54.826774"
+  },
+  {
     "guid": "https://web.eagora.app/a/esplugadefrancoli/details/01MAKZ2YGXTSGHGJZ4P6E8NB6H/bones-festes",
     "title": "L&#039;Ajuntament de l&#039;Espluga de Francolí us desitja Bones Festes!",
     "link": "https://web.eagora.app/a/esplugadefrancoli/details/01MAKZ2YGXTSGHGJZ4P6E8NB6H/bones-festes",
@@ -1590,13 +1598,5 @@
     "published": "2026-10-01T09:04:02+02:00",
     "summary": "Dissabte 3 d'octubre a Montblanc, Ômnium Conca de Barberà presenta el llibre \"la Caixa\" Una història mai no explicada, de Rafa Burgos.Una investigació crítica sobre la institució financera més poderosa del país. Dissabte 3 d'octubre · 18.30 h Sala de les Corts Catalanes, Montblanc",
     "fetched_at": "2026-10-01T11:11:49.255933"
-  },
-  {
-    "guid": "https://web.eagora.app/a/esplugadefrancoli/details/01M3RP88QZCT81FRZAFX96Z6WH/cartell-cinema-casal-montblanqui",
-    "title": "Cartell cinema casal Montblanquí",
-    "link": "https://web.eagora.app/a/esplugadefrancoli/details/01M3RP88QZCT81FRZAFX96Z6WH/cartell-cinema-casal-montblanqui",
-    "published": "2026-09-30T10:18:48+02:00",
-    "summary": "",
-    "fetched_at": "2026-09-30T08:21:27.487065"
   }
 ]
