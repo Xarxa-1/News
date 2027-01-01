@@ -1,5 +1,13 @@
 [
   {
+    "guid": "https://web.eagora.app/a/esplugadefrancoli/details/01MB332SKG16GFHNV28NJDA0ER/actes-de-nadal-del-divendres-1-de-gener",
+    "title": "Actes de Nadal del divendres 1 de gener",
+    "link": "https://web.eagora.app/a/esplugadefrancoli/details/01MB332SKG16GFHNV28NJDA0ER/actes-de-nadal-del-divendres-1-de-gener",
+    "published": "2027-01-01T10:00:13+00:00",
+    "summary": "<div><strong>Any Nou. Celebraci&oacute; de Santa Maria, Mare de D&eacute;u</strong><br /><i>A les 12.30 h a l'esgl&eacute;sia vella de Sant Miquel<br /></i>Organitza: Parr&ograve;quia de Sant Miquel Arc&agrave;ngel\n        \n    </div>",
+    "fetched_at": "2027-01-01T15:50:01.568105"
+  },
+  {
     "guid": "https://web.eagora.app/a/esplugadefrancoli/details/01MA49DB0Y8GPRD1G0BMR7S32H/arribada-del-patge-gregori-a-lespluga",
     "title": "Arribada del patge Gregori a l’Espluga",
     "link": "https://web.eagora.app/a/esplugadefrancoli/details/01MA49DB0Y8GPRD1G0BMR7S32H/arribada-del-patge-gregori-a-lespluga",
@@ -1590,13 +1598,5 @@
     "published": "2026-10-20T09:15:03+02:00",
     "summary": "L'Oficina de Consum de la Conca de Barberà informa: Desconfia dels missatges i correus sospitosos, encara que imitin una empresa, un banc o un organisme oficial. No obris enllaços ni fitxers adjunts de remitents desconeguts. Poden ser phishing i intentar robar-te dades o instal·lar programari maliciós. No facilitis mai dades personals o bancàries en formularis o webs de procedència dubtosa. Com detectar un possible frau? No coneixes el remitent. Hi ha fitxers adjunts sospitosos. El text conté errors o sembla una traducció automàtica. L'enllaç no coincideix amb l'adreça indicada. Et demanen dades amb urgència: compte bloquejat, paquet pendent, premis, promocions... Si has estat víctima d'un frau per internet, denuncia-ho als Mossos d'Esquadra. O internetsegura@gencat.cat",
     "fetched_at": "2026-11-01T14:02:47.147317"
-  },
-  {
-    "guid": "https://web.eagora.app/a/esplugadefrancoli/details/01M5C1DQD72HS5S94WS38KVJEX/horari-dobertura-del-cementiri-municipal-per-tots-sants-2026",
-    "title": "Horari d’obertura del cementiri municipal per Tots Sants 2026",
-    "link": "https://web.eagora.app/a/esplugadefrancoli/details/01M5C1DQD72HS5S94WS38KVJEX/horari-dobertura-del-cementiri-municipal-per-tots-sants-2026",
-    "published": "2026-10-20T08:55:13+02:00",
-    "summary": "Es comunica que el cementiri municipal de l’Espluga de Francolí estarà obert del 23 d’octubre al 3 de novembre de 2026, ambdós inclosos, en horari de 10 a 18 h.",
-    "fetched_at": "2026-11-01T14:02:47.147330"
   }
 ]
